@@ -1,5 +1,29 @@
 [
   {
+    "title": "Saičić predao kandidaturu za predsedničke izbore Mašina DNEVNIK",
+    "url": "https://www.masina.rs/saicic-predao-kandidaturu-za-predsednicke-izbore-masina-dnevnik/",
+    "source": "Mašina",
+    "source_kind": "rss",
+    "summary": "Saičić predao potpise. Kandidaturu najavljuju i bivši radikal, bivša pa nova članica SNS-a, tiktokerka. Šta je, u veoma izvesnoj kampanji, njihov cilj? Zbog pukotina u zidu, iseljavaju se pacijentkinje i bebe iz klinike u Višegradskoj. U kakvom su stanju porodilišta u Srbiji? Štrajk zaposlenih u Muzeju Jugoslavije, traže ostavku v.d. direktorke. REM pokreće nove ispitne postupke protiv medija. Prošlo je 25 meseci od pada nadstrešnice.",
+    "date": "Tue, 01 Dec 2026 18:49:55 +0000",
+    "categories": [
+      "Štrajk / radnička akcija"
+    ],
+    "reasons": [
+      "štrajk/obustava rada + radnički kontekst"
+    ],
+    "query": "",
+    "source_categories": [
+      "Aktuelno",
+      "Politika",
+      "Vesti",
+      "Video",
+      "Mašina dnevnik"
+    ],
+    "first_seen": "2026-12-02T03:24:57+00:00",
+    "last_seen": "2026-12-02T03:24:57+00:00"
+  },
+  {
     "title": "DRI: Ministarstvo rudarstva isplatilo 2,5 miliona dinara za prekovremeni rad, rešenja mimo zakona",
     "url": "https://novaekonomija.rs/vesti-iz-zemlje/dri-ministarstvo-rudarstva-isplatilo-25-miliona-dinara-za-prekovremeni-rad-resenja-mimo-zakona",
     "source": "Nova ekonomija — Srbija",
@@ -20,7 +44,7 @@
       "revizija"
     ],
     "first_seen": "2026-11-30T19:41:00+00:00",
-    "last_seen": "2026-11-30T19:41:00+00:00"
+    "last_seen": "2026-12-02T03:24:57+00:00"
   },
   {
     "title": "Zaposleni u Zavodu za biocide tri meseca bez plate i pet meseci bez naknade za prevoz",
@@ -183,7 +207,7 @@
       "Zoran Miljković"
     ],
     "first_seen": "2026-11-28T15:48:01+00:00",
-    "last_seen": "2026-11-30T19:41:00+00:00"
+    "last_seen": "2026-12-02T03:24:57+00:00"
   },
   {
     "title": "Dopisnici televizije Nova prestaju sa radom zbog neisplaćenih zarada",
@@ -290,13 +314,13 @@
     "source_categories": [
       "Ekonomija",
       "Vesti Zrenjanin",
+      "Daliborka Radenov",
       "Nikola Selaković",
       "radnici",
-      "\"Stil\"",
-      "Daliborka Radenov"
+      "\"Stil\""
     ],
     "first_seen": "2026-11-27T16:57:16+00:00",
-    "last_seen": "2026-11-30T19:41:00+00:00"
+    "last_seen": "2026-12-02T03:24:57+00:00"
   },
   {
     "title": "Jug Srbije ostao bez 13.500 radnih mesta, neophodno okretanje ka domaćim firmama",
@@ -440,7 +464,7 @@
       "dugovanja radnicima"
     ],
     "first_seen": "2026-11-24T18:11:52+00:00",
-    "last_seen": "2026-11-30T19:41:00+00:00"
+    "last_seen": "2026-12-02T03:24:57+00:00"
   },
   {
     "title": "Radnici propalih društvenih firmi u Nišu ponovo protestovali zbog zaostalih plata",
@@ -598,7 +622,7 @@
       "vesti Kragujevac"
     ],
     "first_seen": "2026-11-23T18:41:57+00:00",
-    "last_seen": "2026-11-30T19:41:00+00:00"
+    "last_seen": "2026-12-02T03:24:57+00:00"
   },
   {
     "title": "Sindikat u Stelantisu: Bivši predsednik Srbije uznemirava javnost najavom o premeštanju fabrike",
