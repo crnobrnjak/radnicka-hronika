@@ -27,6 +27,7 @@
   "https://biznis.rs/vesti/srbija/sindikat-trazi-povecanje-plata-od-159-odsto-za-150-000-zaposlenih-kod-drzave/",
   "https://biznis.rs/vesti/srbija/sindikat-trazi-smanjenje-penala-za-prevremenu-penziju-na-015-odsto-i-ukidanje-posle-65-godine-zivota/",
   "https://biznis.rs/vesti/srbija/sindikati-veca-prava-radnika-sigurniji-uslovi-rada-i-snaznije-organizovanje-u-narednih-pet-godina/",
+  "https://biznis.rs/vesti/srbija/vestacka-inteligencija-jos-ne-otpusta-ali-vec-bira-koga-nece-zaposliti/",
   "https://biznis.rs/vesti/srbija/zaposleni-u-elidu-dobili-otkaze-nakon-strajka-zbog-neisplacenih-sest-plata/",
   "https://biznis.rs/vesti/srbija/zaposleni-u-mintu-u-sapcu-nezadovoljni-promenom-rasporeda-najavljuju-strajk/",
   "https://biznis.rs/vesti/srbija/zbog-stecaja-fabrike-8-mart-iz-subotice-150-radnika-ostalo-bez-posla/",
@@ -135,6 +136,7 @@
   "https://nova.rs/vesti/drustvo/doktorka-iz-srbije-i-otisla-da-radi-u-drzavnoj-bolnici-u-crnoj-gori/",
   "https://nova.rs/vesti/drustvo/dopisnici-tv-nova-prestaju-s-radom-zbog-neisplacenih-zarada/",
   "https://nova.rs/vesti/drustvo/httpsnovarsadminpages644816edit/",
+  "https://nova.rs/vesti/drustvo/igor-avzner-sudu-dostavio-dokaze-o-sistematskom-mobingu-nad-novinarima-novars-novina-nova-radar-i-tv-nova/",
   "https://nova.rs/vesti/drustvo/ko-je-direktorka-rem-a-koja-je-dala-otkaz/",
   "https://nova.rs/vesti/drustvo/lojalisti-aktivirali-rezervnu-klupu-nas-protest-o-promenama-na-rts-u-tvrde-da-novi-urednici-nisu-podrzali-zahtev-za-objektivno-izvestavanje/",
   "https://nova.rs/vesti/drustvo/najavili-strajk-zbog-neisplacenih-plata-pa-proglaseni-tehnoloskim-viskom-radnici-fabrike-u-pojatama-traze-svoj-novac/",
@@ -186,6 +188,7 @@
   "https://novaekonomija.rs/vesti-iz-zemlje/odeon-zeljka-mitrovica-imao-neto-gubitak-od-246-miliona-dinara",
   "https://novaekonomija.rs/vesti-iz-zemlje/pocela-isplata-zarada-zaposlenima-u-apoteci-beograd",
   "https://novaekonomija.rs/vesti-iz-zemlje/predsednistvo-srbije-nije-ispunilo-obecanje-radnici-apoteka-beograd-juce-nisu-primili-16-zaostalih-plata",
+  "https://novaekonomija.rs/vesti-iz-zemlje/sindikat-apoteke-beograd-trazi-isplatu-zaostalih-zarada-i-overu-zdravstvenih-knjizica",
   "https://novaekonomija.rs/vesti-iz-zemlje/sindikat-centar-delimicno-ponisten-i-tender-za-trolejbuse-gsp-beograd",
   "https://novaekonomija.rs/vesti-iz-zemlje/svake-nedelje-u-srbiji-pogine-po-jedan-radnik-previse-je-onih-koji-nisu-radili-na-manekenskoj-pisti",
   "https://novaekonomija.rs/vesti-iz-zemlje/zaposleni-u-apoteci-beograd-ocekuju-da-im-danas-bude-uplaceno-16-i-po-zaostalih-plata",
@@ -280,6 +283,7 @@
   "https://www.danas.rs/vesti/drustvo/u-jednoj-prosvetnoj-godini-preko-sto-otkaza/",
   "https://www.danas.rs/vesti/drustvo/u-prvoj-tehnickoj-skoli-u-kragujevcu-normalizovana-nastava-posle-incidenta/",
   "https://www.danas.rs/vesti/drustvo/ukidanje-bia-otvaranje-disijea/",
+  "https://www.danas.rs/vesti/drustvo/unija-sindikata-prosvetnih-radnika-es-dnevnik/",
   "https://www.danas.rs/vesti/drustvo/unija-sindikata-prosvetnih-radnika-tuzba-protiv-vlade/",
   "https://www.danas.rs/vesti/drustvo/unija-sprs-do-kraja-2026-godine-nisu-obezbedjena-sredstva-za-povecanje-zarada-zaposlenih-u-prosveti/",
   "https://www.danas.rs/vesti/drustvo/uns-vise-desetina-novinara-republike-ostalo-bez-posla/",
@@ -345,6 +349,7 @@
   "https://www.danas.rs/vesti/ekonomija/vestacka-inteligencija-ai-it-industrija-radna-mesta/",
   "https://www.danas.rs/vesti/ekonomija/vucic-ogromno-povecanje-minimalca/",
   "https://www.danas.rs/vesti/ekonomija/zaposleni-u-elidu-strajkovali-zbog-neisplacenih-sest-plata-dobili-otkaz-zbog-narusavanja-discipline/",
+  "https://www.danas.rs/vesti/ekonomija/zaposlenima-apoteke-beograd-kasne-tri-plate-zdravstveno-osiguranje-istice-31-decembra-a-obecane-isporuke-lekova-nema/",
   "https://www.danas.rs/vesti/ekonomija/zeleznicki-saobracaj-na-kosovu-obustavljen-zbog-strajka-radnika-infrakosa/",
   "https://www.glassumadije.rs/asns-16-odsto-povisice-za-radnike-kragujevacke-fabrike-zastava-tervo/",
   "https://www.glassumadije.rs/popisan-sporazum-o-zajednickom-delovanju-vojnih-sindikata-za-odbrambenu-industriju-srbije/",
@@ -436,5 +441,6 @@
   "https://zrenjaninski.com/ekonomija/najcesce-povrede-na-radu-uzroci-prevencija-i-mere-zastite-zaposlenih/",
   "https://zrenjaninski.com/ekonomija/odlazak-drekslmajera-otvorio-pitanje-koliko-je-radnike-kostao-posao-u-ovoj-fabrici/",
   "https://zrenjaninski.com/ekonomija/radnici-stila-bez-15-plata-i-zdravstvenog-osiguranja-ovo-je-mucenje-i-patnja/",
-  "https://zrenjaninski.com/ekonomija/strahujete-da-biste-mogli-da-ostanete-bez-posla-nsz-ima-vaznu-poruku-za-vas/"
+  "https://zrenjaninski.com/ekonomija/strahujete-da-biste-mogli-da-ostanete-bez-posla-nsz-ima-vaznu-poruku-za-vas/",
+  "https://zrenjaninski.com/ekonomija/zrenjaninskoj-firmi-zbog-duga-prodaju-tri-automobila-zaposleni-mesecima-bez-zarada/"
 ]
