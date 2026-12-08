@@ -1,5 +1,55 @@
 [
   {
+    "title": "„TEKLAS“ DELI OTKAZE",
+    "url": "https://vesnik017.rs/teklas-deli-otkaze/",
+    "source": "Vesnik017 — Privreda",
+    "source_kind": "rss",
+    "summary": "Autor: Lj. P. VLADIČIN HAN – Od nekih od zaposlenih u „Teklas Atomotiv“ d.o.o. kompaniji iz Turske koja od 2016. posluje u Vladičinom Hanu, danas smo dobili informacije da su… Članak „TEKLAS“ DELI OTKAZE se pojavljuje prvo na Vesnik017 .",
+    "date": "Tue, 08 Dec 2026 18:09:37 +0000",
+    "categories": [
+      "Otkazi / radna mesta"
+    ],
+    "reasons": [
+      "otkaz + zaposleni/radnik/sindikat"
+    ],
+    "query": "",
+    "source_categories": [
+      "Aktuelno",
+      "Lokalne vesti",
+      "Privreda"
+    ],
+    "first_seen": "2026-12-08T18:59:35+00:00",
+    "last_seen": "2026-12-08T18:59:35+00:00"
+  },
+  {
+    "title": "ASNS „Zastava oružje“ upozorava na urušavanje fabrike i kršenje radničkih prava",
+    "url": "https://www.masina.rs/asns-zastava-oruzje-upozorava-na-urusavanje-fabrike-i-krsenje-radnickih-prava/",
+    "source": "Mašina",
+    "source_kind": "rss",
+    "summary": "Asocijacija slobodnih i nezavisnih sindikata (ASNS) – Sindikat „Zastava oružje“ upozorio je na alarmantno stanje u jednoj od najznačajnijih fabrika namenske industrije u Srbiji, zahtevajući utvrđivanje odgovornosti organa upravljanja zbog, kako navode, višegodišnjeg urušavanja preduzeća i grubog kršenja radničkih i ljudskih prava.",
+    "date": "Tue, 08 Dec 2026 13:43:29 +0000",
+    "categories": [
+      "Radna prava / mobing",
+      "Sindikalno pitanje"
+    ],
+    "reasons": [
+      "radnička prava",
+      "sindikat + konkretno pitanje rada"
+    ],
+    "query": "",
+    "source_categories": [
+      "Ekonomija",
+      "Radna prava",
+      "Vesti",
+      "ASNS",
+      "Asocijacija slobodnih i nezavisnih sindikata",
+      "sindikati",
+      "zastava oružje"
+    ],
+    "first_seen": "2026-12-08T18:59:35+00:00",
+    "last_seen": "2026-12-08T18:59:35+00:00"
+  },
+  {
     "title": "Igor Avžner sudu dostavio dokaze o sistematskom mobingu nad novinarima Nova.rs, novina Nova, Radar i TV Nova",
     "url": "https://nova.rs/vesti/drustvo/igor-avzner-sudu-dostavio-dokaze-o-sistematskom-mobingu-nad-novinarima-novars-novina-nova-radar-i-tv-nova/",
     "source": "Nova — Društvo",
@@ -41,7 +91,7 @@
       "Apoteka Beograd"
     ],
     "first_seen": "2026-12-07T20:08:01+00:00",
-    "last_seen": "2026-12-07T20:08:01+00:00"
+    "last_seen": "2026-12-08T18:59:35+00:00"
   },
   {
     "title": "Zaposlenima Apoteke Beograd kasne tri plate, zdravstveno osiguranje ističe 31. decembra, a obećane isporuke lekova nema",
@@ -68,7 +118,7 @@
       "plata"
     ],
     "first_seen": "2026-12-07T20:08:01+00:00",
-    "last_seen": "2026-12-07T20:08:01+00:00"
+    "last_seen": "2026-12-08T18:59:35+00:00"
   },
   {
     "title": "Unija sindikata prosvetnih radnika traži preispitivanje odluke o pristupu esDnevniku",
@@ -115,7 +165,7 @@
       "\"Stil\""
     ],
     "first_seen": "2026-12-07T20:08:01+00:00",
-    "last_seen": "2026-12-07T20:08:01+00:00"
+    "last_seen": "2026-12-08T18:59:35+00:00"
   },
   {
     "title": "Veštačka inteligencija još ne otpušta, ali već bira koga neće zaposliti",
@@ -999,7 +1049,7 @@
       "Zoran Miljković"
     ],
     "first_seen": "2026-11-28T15:48:01+00:00",
-    "last_seen": "2026-12-07T20:08:01+00:00"
+    "last_seen": "2026-12-08T18:59:35+00:00"
   },
   {
     "title": "Dopisnici televizije Nova prestaju sa radom zbog neisplaćenih zarada",
@@ -1106,13 +1156,13 @@
     "source_categories": [
       "Ekonomija",
       "Vesti Zrenjanin",
-      "Daliborka Radenov",
       "Nikola Selaković",
       "radnici",
-      "\"Stil\""
+      "\"Stil\"",
+      "Daliborka Radenov"
     ],
     "first_seen": "2026-11-27T16:57:16+00:00",
-    "last_seen": "2026-12-07T20:08:01+00:00"
+    "last_seen": "2026-12-08T18:59:35+00:00"
   },
   {
     "title": "Jug Srbije ostao bez 13.500 radnih mesta, neophodno okretanje ka domaćim firmama",
@@ -1414,7 +1464,7 @@
       "vesti Kragujevac"
     ],
     "first_seen": "2026-11-23T18:41:57+00:00",
-    "last_seen": "2026-12-07T20:08:01+00:00"
+    "last_seen": "2026-12-08T18:59:35+00:00"
   },
   {
     "title": "Sindikat u Stelantisu: Bivši predsednik Srbije uznemirava javnost najavom o premeštanju fabrike",
