@@ -1,10 +1,239 @@
 [
   {
+    "title": "Sindikat zaposlenih u socijalnoj zaštiti: Hitno povećati zarade i vratiti radnička prava",
+    "url": "https://www.masina.rs/sindikat-zaposlenih-u-socijalnoj-zastiti-hitno-povecati-zarade-i-vratiti-radnicka-prava/",
+    "source": "Mašina",
+    "source_kind": "rss",
+    "summary": "Sindikat zaposlenih u socijalnoj zaštiti Republike Srbije pozdravlja imenovanje mandatara za sastav nove Vlade Republike Srbije Dejana Šoškića i očekuje da se proces formiranja Vlade okonča u najkraćem roku, kako bi se bez odlaganja pristupilo rešavanju nagomilanih problema u sistemu socijalne zaštite.",
+    "date": "Thu, 24 Dec 2026 12:58:28 +0000",
+    "categories": [
+      "Radna prava / mobing",
+      "Sindikalno pitanje"
+    ],
+    "reasons": [
+      "radnička prava",
+      "sindikat + konkretno pitanje rada"
+    ],
+    "query": "",
+    "source_categories": [
+      "Ekonomija",
+      "Radna prava",
+      "Vesti",
+      "Sindikat zaposlenih u socijalnoj zaštiti",
+      "socijalna zaštita"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Radnici \"Zastava oružja\" u ponedeljak izlaze na ulice Kragujevca: Protestuju zbog neisplaćenih zarada i neispunjenih zahteva",
+    "url": "https://nova.rs/vesti/drustvo/radnici-zastava-oruzja-u-ponedeljak-izlaze-na-ulice-kragujevca-protestuju-zbog-neisplacenih-zarada-i-neispunjenih-zahteva/",
+    "source": "Nova — Društvo",
+    "source_kind": "rss",
+    "summary": "Radnici \"Zastava oružja A.D.\" Kragujevac u četvrtak su na sednici Skupštine sindikalne organizacije doneli odluku da u ponedeljak izađu na ulice Kragu",
+    "date": "Thu, 24 Dec 2026 13:52:40 +0100",
+    "categories": [
+      "Neisplaćene / umanjene zarade",
+      "Radnički protest"
+    ],
+    "reasons": [
+      "neisplaćena zarada/akontacija",
+      "radnici/zaposleni protestuju"
+    ],
+    "query": "",
+    "source_categories": [
+      "Društvo",
+      "kragujevac",
+      "radnici",
+      "zastava oružje"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Radnici \"Zastava oružja\" u ponedeljak izlaze na ulice Kragujevca zbog neisplaćenih zarada i neispunjenih zahteva",
+    "url": "https://n1info.rs/vesti/radnici-zastava-oruzja-u-ponedeljak-izlaze-na-ulice-kragujevca-zbog-neisplacenih-zarada-i-neispunjenih-zahteva/",
+    "source": "N1 — Vesti",
+    "source_kind": "rss",
+    "summary": "Radnici \"Zastava oružja A.D.\" Kragujevac u četvrtak su na sednici Skupštine sindikalne organizacije doneli odluku da u ponedeljak izađu na ulice Kragu",
+    "date": "Thu, 24 Dec 2026 13:48:37 +0100",
+    "categories": [
+      "Neisplaćene / umanjene zarade"
+    ],
+    "reasons": [
+      "neisplaćena zarada/akontacija"
+    ],
+    "query": "",
+    "source_categories": [
+      "Vesti",
+      "radnici",
+      "kragujevac",
+      "zastava oružje"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Protest radnika Pokrajinskog PIO fonda u Novom Sadu: „Oni koji su od nas napravili partijsku filijalu SNS-a moraju biti kažnjeni“",
+    "url": "https://www.danas.rs/vesti/ekonomija/protest-radnika-pokrajinskog-pio-fonda-novi-sad/",
+    "source": "Danas — Ekonomija",
+    "source_kind": "rss",
+    "summary": "Radnici Pokrajinskog PIO fonda protestovali su danas ispred sedišta te institucije u Novom Sadu.",
+    "date": "Thu, 24 Dec 2026 12:42:42 +0000",
+    "categories": [
+      "Radnički protest"
+    ],
+    "reasons": [
+      "radnici/zaposleni protestuju"
+    ],
+    "query": "",
+    "source_categories": [
+      "Ekonomija",
+      "Milan Šućak",
+      "pio fond",
+      "Pokrajinski PIO fond",
+      "uzbunjivači"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Vrhovni sud pozvao Vladu u tehničkom mandatu da produži radni odnos zaposelnima u pravosuđu",
+    "url": "https://www.danas.rs/vesti/drustvo/vrhovni-sud-pozvao-vladu-u-tehnickom-mandatu-da-produzi-radni-odnos-zaposelnima-u-pravosudju/",
+    "source": "Danas — Društvo",
+    "source_kind": "rss",
+    "summary": "Predsednik Vrhovnog suda u Beogradu Miroljub Tomić pozvao je danas Ministarstvo pravde i Vladu Srbije u tehničkom mandatu da produži radni odnos određenom broju zaposlenih u pravosuđu koji trenutno rade na određeno vreme.",
+    "date": "Thu, 24 Dec 2026 12:12:55 +0000",
+    "categories": [
+      "Uslovi rada"
+    ],
+    "reasons": [
+      "rad na određeno"
+    ],
+    "query": "",
+    "source_categories": [
+      "Društvo",
+      "Miroljub Tomić",
+      "Vlada Srbije",
+      "Vrhovni sud Srbije",
+      "Zaposleni u pravosuđu"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Istraživanje tržišta rada: Strah od otkaza u Srbiji i dalje najviši u regionu",
+    "url": "https://www.danas.rs/vesti/ekonomija/trziste-rada-istrazivanje-promena-posla-otkaz/",
+    "source": "Danas — Ekonomija",
+    "source_kind": "rss",
+    "summary": "Udeo zaposlenih u Srbiji koji u narednih godinu dana planiraju promenu posla manji je za oko trećinu nego prethodne godine, ali strah od otkaza ostaje najviši u regionu - pokazuje najnovije Regionalno istraživanje tržišta rada koje je sprovela kompanija Alma Career.",
+    "date": "Thu, 24 Dec 2026 11:22:03 +0000",
+    "categories": [
+      "Otkazi / radna mesta"
+    ],
+    "reasons": [
+      "otkaz + zaposleni/radnik/sindikat"
+    ],
+    "query": "",
+    "source_categories": [
+      "Ekonomija",
+      "Gubitak posla",
+      "Istraživanje",
+      "Poslovi Infostud",
+      "region",
+      "trziste rada"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Reljanović za N1 o produžetku ugovora zaposlenih u javnom sektoru: Ko će moći da pređe u rad na neodređeno vreme",
+    "url": "https://n1info.rs/biznis/reljanovic-za-n1-o-produzetku-ugovora-zaposlenih-u-javnom-sektoru-ko-ce-moci-da-predje-u-rad-na-neodredjeno-vreme/",
+    "source": "N1 — Biznis",
+    "source_kind": "rss",
+    "summary": "Zaposleni u javnom sektoru na ugovorima na određeno i ugovorima o povremeno privremenim poslovima preći će u rad na neodređeno vreme, rekao je juče pr",
+    "date": "Thu, 24 Dec 2026 08:34:04 +0100",
+    "categories": [
+      "Uslovi rada"
+    ],
+    "reasons": [
+      "rad na određeno"
+    ],
+    "query": "",
+    "source_categories": [
+      "Ekonomija",
+      "mario reljanović",
+      "ppp ugovori",
+      "ugovori na određeno",
+      "radna prava",
+      "privremeno povremeni poslovi",
+      "ugovori na neodređeno"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Kragujevački oružari nastavili štrajk, direktor najavio isplatu zaostale zarade do petka",
+    "url": "https://www.glassumadije.rs/kragujevacki-oruzari-nastavili-strajk-direktor-najavio-isplatu-zaostale-zarade-do-petka/",
+    "source": "Glas Šumadije — Ekonomija",
+    "source_kind": "rss",
+    "summary": "Radnici fabrike Zastava oružje u Kragujevcu održali su i danas jednočasovni štrajk upozorenja i zbor radnika u krugu te firme, zbog kašnjenja isplate za novembar. Predsednik Samostalnog sindikata fabrike Aleksandar Tadić rekao je za agenciju Beta da su njihovi predstavnici odbili danas da odu na sastanak sa generalnim direktorom fabrike i pozvali njega da se […] The post Kragujevački oružari nastavili štrajk, direktor najavio isplatu zaostale zarade do petka appeared first on Glas Šumadije .",
+    "date": "Wed, 23 Dec 2026 19:32:07 +0000",
+    "categories": [
+      "Štrajk / radnička akcija",
+      "Sindikalno pitanje"
+    ],
+    "reasons": [
+      "štrajk/obustava rada + radnički kontekst",
+      "sindikat + konkretno pitanje rada"
+    ],
+    "query": "",
+    "source_categories": [
+      "Ekonomija",
+      "Grad",
+      "Glas Šumadije",
+      "Kragujevac",
+      "oružari",
+      "Saša Milošević",
+      "vesti iz Kragujevca i Šumadije",
+      "vesti Kragujevac",
+      "Zastava oružje"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
+    "title": "Kragujevački oružari nastavili štrajk, direktor najavio isplatu zaostale zarade do petka",
+    "url": "https://biznis.rs/vesti/kragujevacki-oruzari-nastavili-strajk-direktor-najavio-isplatu-zaostale-zarade-do-petka/",
+    "source": "Biznis.rs — Vesti",
+    "source_kind": "rss",
+    "summary": "Radnici fabrike Zastava oružje u Kragujevcu održali su i danas jednočasovni štrajk upozorenja i zbor radnika u krugu te firme, zbog kašnjenja isplate za novembar. Predsednik Samostalnog sindikata fabrike Aleksandar Tadić rekao je za agenciju Beta da su njihovi predstavnici odbili danas da odu na sastanak sa generalnim direktorom fabrike...",
+    "date": "Wed, 23 Dec 2026 15:42:00 +0000",
+    "categories": [
+      "Štrajk / radnička akcija",
+      "Sindikalno pitanje"
+    ],
+    "reasons": [
+      "štrajk/obustava rada + radnički kontekst",
+      "sindikat + konkretno pitanje rada"
+    ],
+    "query": "",
+    "source_categories": [
+      "Srbija",
+      "Vesti",
+      "RADNICI",
+      "ŠTRAJK",
+      "VESTI"
+    ],
+    "first_seen": "2026-12-24T14:17:45+00:00",
+    "last_seen": "2026-12-24T14:17:45+00:00"
+  },
+  {
     "title": "Nema usluge Wolta u Pančevu: Dostavljači u totalnom štrajku",
     "url": "https://www.b92.net/biz/srbija/vesti/296063/nema-usluge-wolta-u-pancevu-dostavljaci-u-totalnom-strajku/vest",
     "source": "B92 — Biz",
     "source_kind": "html",
-    "summary": "5 Sindikat traži pregovore Nema usluge Wolta u Pančevu: Dostavljači u totalnom štrajku Svi Wolt partner dostavljači u Pančevu već osmi dan su u totalnoj obustavi rada i kažu da se \"neće vratiti na teren samo na osnovu na usmenih obećanja\". 13:07 23.12.2026. 2 h",
+    "summary": "15 Sindikat traži pregovore Nema usluge Wolta u Pančevu: Dostavljači u totalnom štrajku Svi Wolt partner dostavljači u Pančevu već osmi dan su u totalnoj obustavi rada i kažu da se \"neće vratiti na teren samo na osnovu na usmenih obećanja\". 13:07 23.12.2026. 1 d",
     "date": "",
     "categories": [
       "Štrajk / radnička akcija",
@@ -17,7 +246,7 @@
     "query": "",
     "source_categories": [],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Kragujevački oružari štrajkovali i danas: Nije obezbeđen novac za novembarske plate",
@@ -40,7 +269,7 @@
       "zastava oružje"
     ],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Vreme za „čvrsta obećanja” isteklo, i dalje bez novembarske plate: Sindkalna organizacija Zastava oružje",
@@ -65,7 +294,7 @@
       "Zastava oružje"
     ],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "ORUŽARI: Održan još jedan zbor radnika – štrajk se nastavlja",
@@ -89,7 +318,7 @@
       "U žiži"
     ],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Sindikat „Nezavisnost“ daje podršku štrajku Wolt dostavljača u Pančevu",
@@ -141,7 +370,7 @@
       "Volt"
     ],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Sindikat sudske vlasti najavljuje krivičnu prijavu protiv Vladine komisije zbog neproduženja ugovora",
@@ -191,7 +420,7 @@
       "Zastava oružje"
     ],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Sindikat GSP-a traži proširenje istrage o Šapiću",
@@ -214,7 +443,7 @@
       "Sindikat GSP Centar"
     ],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Novosadski Dnevnik pred stečajem, radnici ostaju bez posla",
@@ -314,7 +543,7 @@
       "Zastava oružje"
     ],
     "first_seen": "2026-12-23T14:15:10+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Više od 2.000 radnika u firmi Zastava oružje preti štrajkom: Traže smene i hitnu isplatu zarada",
@@ -338,7 +567,7 @@
       "zastava oružje"
     ],
     "first_seen": "2026-12-22T14:32:18+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "Štrajk upozorenja u fabrici Zastava oružje zbog neisplaćenih zarada",
@@ -816,7 +1045,7 @@
       "Zastava oružje"
     ],
     "first_seen": "2026-12-19T12:42:33+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "JGSP Novi Sad tvrdi da je policija bila u tom preduzeću samo jedan dan",
@@ -1918,7 +2147,7 @@
       "Privreda"
     ],
     "first_seen": "2026-12-08T18:59:35+00:00",
-    "last_seen": "2026-12-23T14:15:10+00:00"
+    "last_seen": "2026-12-24T14:17:45+00:00"
   },
   {
     "title": "ASNS „Zastava oružje“ upozorava na urušavanje fabrike i kršenje radničkih prava",
